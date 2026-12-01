@@ -46,15 +46,15 @@ public class PlayerClassHandler :MonoBehaviour
         currentClass = newClass;
         unlockedNodes.Clear();
 
-        currentWeapon = newClass.defaultWeapon;
-        equippedSpells = new List<SpellData>(newClass.defaultSpells);
+        if (currentWeapon == null) currentWeapon = newClass.defaultWeapon;
+        if (equippedSpells[0]==null && equippedSpells[1] == null)equippedSpells = new List<SpellData>(newClass.defaultSpells);
 
         RecalculatePlayerStats();
 
         player.SetCurrentHp(player.MaxHp);
     }
 
-    private void RecalculatePlayerStats()
+    public void RecalculatePlayerStats()
     {
         if (currentClass == null || player == null) return;
 
@@ -80,7 +80,7 @@ public class PlayerClassHandler :MonoBehaviour
         float finalMaxHp = currentClass.baseMaxHP + totalHealthBonus;
         float finalSpeed = currentClass.baseSPEED + totalSpeedBonus;
         float finalDmg = currentClass.baseDMG + totalAttackBonus + weaponDMGBonus;
-        float finalAttackSpeed = currentClass.baseAttackSpeed + totalAttackSpeedBonus * weaponAttackSpeedBonus;
+        float finalAttackSpeed = (currentClass.baseAttackSpeed + totalAttackSpeedBonus) * weaponAttackSpeedBonus;
         float finalDef = currentClass.baseDEF + totalDefensBonus;
 
         player.SetStats(finalMaxHp, finalDmg,finalAttackSpeed, finalSpeed, finalDef);

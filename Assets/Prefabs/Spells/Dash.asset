@@ -15,8 +15,9 @@ MonoBehaviour:
   spellName: Dash
   cooldown: 5
   DMG: 0
+  isUnlocked: 1
   allowedClasses: []
-  spellIcon: {fileID: 0}
+  spellIcon: {fileID: 1514181049279601983, guid: 854b149db2d812142895592303acf800, type: 3}
   projectileSprite: {fileID: 0}
   spellType: 1
   potency: 15

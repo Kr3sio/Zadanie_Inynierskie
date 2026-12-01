@@ -13,9 +13,12 @@ MonoBehaviour:
   m_Name: Mjolnir
   m_EditorClassIdentifier: Assembly-CSharp::WeaponData
   weaponName: Mjolnir
-  baseDMG: 5
+  baseDMG: 8
   attackSpeed: 1.2
   weaponIcon: {fileID: 947115791405492096, guid: aea5dd361d645244da088e7d37a58c0e, type: 3}
   isUnlocked: 1
   price: 0
+  description: 
+  attackRadius: 1
+  attackOffset: 1
   allowedClasses: []

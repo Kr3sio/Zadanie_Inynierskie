@@ -13,13 +13,15 @@ MonoBehaviour:
   m_Name: Rogue
   m_EditorClassIdentifier: Assembly-CSharp::CharacterClass
   className: Rogue
+  icon: {fileID: 7972541164718431931, guid: d8c987a2ec128744da65420bfb2963f7, type: 3}
   description: 
+  isUnlocked: 1
   baseMaxHP: 10
   baseDMG: 6
   baseAttackSpeed: 1
   baseDEF: 2
   baseSPEED: 6
   allClassNodes: []
-  defaultWeapon: {fileID: 0}
+  defaultWeapon: {fileID: 11400000, guid: 2a4247c471b2f30409f6008bf6849bfc, type: 2}
   defaultSpells: []
   maxSpellSlots: 2

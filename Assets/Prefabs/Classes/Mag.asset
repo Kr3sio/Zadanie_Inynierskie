@@ -12,16 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97931c820e52d074e8b30d01abb7d405, type: 3}
   m_Name: Mag
   m_EditorClassIdentifier: Assembly-CSharp::CharacterClass
-  className: 
+  className: Mag
+  icon: {fileID: -4182382401047476014, guid: d8c987a2ec128744da65420bfb2963f7, type: 3}
   description: 
+  isUnlocked: 1
   baseMaxHP: 11
   baseDMG: 2
   baseAttackSpeed: 1
   baseDEF: 3
   baseSPEED: 4
   allClassNodes: []
-  defaultWeapon: {fileID: 0}
+  defaultWeapon: {fileID: 11400000, guid: 2a4247c471b2f30409f6008bf6849bfc, type: 2}
   defaultSpells:
   - {fileID: 11400000, guid: f4b3bcbb81dfded47b2e33875b5ff7a5, type: 2}
   - {fileID: 11400000, guid: f4ca2f2e2e1709a4a8a48d476f149c10, type: 2}
-  maxSpellSlots: 2
+  maxSpellSlots: 3

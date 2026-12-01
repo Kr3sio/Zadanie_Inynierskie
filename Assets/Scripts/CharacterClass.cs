@@ -8,6 +8,8 @@ using UnityEngine;
 public class CharacterClass : ScriptableObject
 {
     public string className;
+
+    public Sprite icon;
     [TextArea] public string description;
     public bool isUnlocked = false;
 

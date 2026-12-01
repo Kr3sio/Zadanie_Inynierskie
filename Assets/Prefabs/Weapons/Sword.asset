@@ -16,6 +16,9 @@ MonoBehaviour:
   baseDMG: 5
   attackSpeed: 1.5
   weaponIcon: {fileID: 3495713834309950518, guid: 20f4a3a41a9bcbf4a951959f4d9fcdf2, type: 3}
-  isUnlocked: 0
+  isUnlocked: 1
   price: 0
+  description: 
+  attackRadius: 1
+  attackOffset: 1
   allowedClasses: []

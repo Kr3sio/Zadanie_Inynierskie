@@ -13,7 +13,9 @@ MonoBehaviour:
   m_Name: Warrior
   m_EditorClassIdentifier: Assembly-CSharp::CharacterClass
   className: Warrior
+  icon: {fileID: 2988017124198861245, guid: d8c987a2ec128744da65420bfb2963f7, type: 3}
   description: 
+  isUnlocked: 1
   baseMaxHP: 11
   baseDMG: 2
   baseAttackSpeed: 1

@@ -12,7 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00775a64803dbf742a0d526102a0b57c, type: 3}
   m_Name: FireBall
   m_EditorClassIdentifier: Assembly-CSharp::SpellData
-  spellName: 
+  spellName: Fire ball
   cooldown: 20
   DMG: 40
-  spellIcon: {fileID: 0}
+  isUnlocked: 1
+  allowedClasses: []
+  spellIcon: {fileID: -914013280265840472, guid: f78cb37ccd4b3f84ab1e72fd10bc93a8, type: 3}
+  projectileSprite: {fileID: 0}
+  spellType: 0
+  potency: 0
+  duration: 0

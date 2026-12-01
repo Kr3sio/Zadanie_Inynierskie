@@ -272,7 +272,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoomManager
   roomPrefabs:
   - {fileID: 4017930000596451555, guid: 18787a3ed56f75d4dbb69b05c15b99e4, type: 3}
-  - {fileID: 4017930000596451555, guid: 69ea4ef682660b64cab165455a2b3245, type: 3}
+  - {fileID: 4017930000596451555, guid: be636328248839848b80a8d7944c3e57, type: 3}
   maxRooms: 15
   minRooms: 15
   gridSizeX: 10

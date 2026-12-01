@@ -1,7 +1,10 @@
+using System;
 using UnityEngine;
 
 public class Room : MonoBehaviour
 {
+
+    
 
     [Header("Doors")]
     [SerializeField] GameObject topDoor;
@@ -22,33 +25,40 @@ public class Room : MonoBehaviour
     [SerializeField] private SpriteRenderer leftDoorRenderer;
     [SerializeField] private SpriteRenderer rightDoorRenderer;
 
+    [Header("Doors Graphics")]
+
+    [SerializeField] private Sprite closedDoorSprite;
+    [SerializeField] private Sprite openDoorSprite;
+
     public Vector2Int RoomIndex { get; set; }
 
     public Enemy_Respowner enemySpawner;
+
+    
 
     public void OpenDoor(Vector2Int direction)
     {
         if (direction == Vector2.up)
         {
-            topDoorRenderer.color = Color.black;
+            topDoorRenderer.sprite = openDoorSprite;
             topDoorCollider.enabled = false;
         }
 
         if (direction == Vector2.down)
         {
-            bottomDoorRenderer.color = Color.black;
+            bottomDoorRenderer.sprite = openDoorSprite;
             bottomDoorCollider.enabled = false;
         }
 
         if (direction == Vector2.right)
         {
-            rightDoorRenderer.color = Color.black;
+            rightDoorRenderer.sprite = openDoorSprite;
             rightDoorCollider.enabled = false;
         }
 
         if (direction == Vector2.left)
         {
-            leftDoorRenderer.color = Color.black;
+            leftDoorRenderer.sprite = openDoorSprite;
             leftDoorCollider.enabled = false;
         }
     }
@@ -57,25 +67,25 @@ public class Room : MonoBehaviour
     {
         if (direction == Vector2.up)
         {
-            topDoorRenderer.color = Color.red;
+            topDoorRenderer.sprite = closedDoorSprite;
             topDoorCollider.enabled = true;
         }
 
         if (direction == Vector2.down)
         {
-            bottomDoorRenderer.color = Color.red;
+            bottomDoorRenderer.sprite = closedDoorSprite;
             bottomDoorCollider.enabled = true;
         }
 
         if (direction == Vector2.right)
         {
-            rightDoorRenderer.color = Color.red;
+            rightDoorRenderer.sprite = closedDoorSprite;
             rightDoorCollider.enabled = true;
         }
 
         if (direction == Vector2.left)
         {
-            leftDoorRenderer.color = Color.red;
+            leftDoorRenderer.sprite = closedDoorSprite;
             leftDoorCollider.enabled = true;
         }
     }

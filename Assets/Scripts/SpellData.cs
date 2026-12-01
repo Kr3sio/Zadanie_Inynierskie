@@ -11,6 +11,8 @@ public class SpellData : ScriptableObject
     public float cooldown = 20f;
     public float DMG = 40f;
 
+    public bool isUnlocked = false;
+
     [Header("Wymagania klas")]
     [Tooltip("Lista klas, które mogą używać tego czaru. Jeśli lista jest pusta, każdy może go użyć.")]
     public List<CharacterClass> allowedClasses = new List<CharacterClass>();

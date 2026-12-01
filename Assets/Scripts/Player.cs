@@ -201,7 +201,7 @@ public class Player : Entity
     {
         if (anim != null)
         {
-            anim.SetFloat("AttackSpeedMultiplayer", attackSpeed);
+            //anim.SetFloat("AttackSpeedMultiplayer", attackSpeed);
             anim.SetTrigger("attack");
             
         }
