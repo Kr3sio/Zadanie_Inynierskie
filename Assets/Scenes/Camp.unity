@@ -1118,6 +1118,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7571051264685268726, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
   m_PrefabInstance: {fileID: 85800707}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &85800713 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 85800707}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1 &87733392 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4040386171299751195, guid: 707bdbb7f6b06104fbdcbc86445812c6, type: 3}
@@ -2244,6 +2255,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7571051264685268726, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
   m_PrefabInstance: {fileID: 325574320}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &335855922 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 49283708}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1 &389257036
 GameObject:
   m_ObjectHideFlags: 0
@@ -2285,6 +2307,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1835525017828269298, guid: d1231165f24f1624f943d87887030116, type: 3}
   m_PrefabInstance: {fileID: 138900145}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &433791624 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 135084535}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1 &442755135 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1835525017828269298, guid: d1231165f24f1624f943d87887030116, type: 3}
@@ -3418,6 +3451,17 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!114 &804480702 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 79768534}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1 &805516351
 GameObject:
   m_ObjectHideFlags: 0
@@ -3544,6 +3588,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 805516351}
   m_CullTransparentMesh: 1
+--- !u!114 &807292717 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 20411310}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1001 &820663412
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3663,6 +3718,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7571051264685268726, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
   m_PrefabInstance: {fileID: 820663412}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &820663418 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 820663412}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1 &833369794
 GameObject:
   m_ObjectHideFlags: 0
@@ -4129,6 +4195,11 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.0823183, y: 0.76479626}
   m_EdgeRadius: 0
+--- !u!1 &963572517 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1835525017828269298, guid: d1231165f24f1624f943d87887030116, type: 3}
+  m_PrefabInstance: {fileID: 1188829732}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &971717562
 GameObject:
   m_ObjectHideFlags: 0
@@ -4243,6 +4314,17 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &984584653 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 16880181}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1 &989941220
 GameObject:
   m_ObjectHideFlags: 0
@@ -4405,6 +4487,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1022990803}
   m_CullTransparentMesh: 1
+--- !u!114 &1037888134 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 237798002}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1001 &1042987804
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4815,6 +4908,11 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3279884377930667706, guid: 117fe02aef750de4d89604fe9e36cfd9, type: 3}
   m_PrefabInstance: {fileID: 1152002127}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1156325074 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1835525017828269298, guid: d1231165f24f1624f943d87887030116, type: 3}
+  m_PrefabInstance: {fileID: 1700559616}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1170596890
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4934,6 +5032,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7571051264685268726, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
   m_PrefabInstance: {fileID: 1170596890}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1170596896 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 1170596890}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!114 &1187496532 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8361876209125160904, guid: d1231165f24f1624f943d87887030116, type: 3}
@@ -5166,6 +5275,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1214278461}
   m_CullTransparentMesh: 1
+--- !u!114 &1228460573 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 111164112}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1 &1283046470
 GameObject:
   m_ObjectHideFlags: 0
@@ -5422,6 +5542,28 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7571051264685268726, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
   m_PrefabInstance: {fileID: 1292355517}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1292355523 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 1292355517}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
+--- !u!114 &1304878673 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 49046829}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1 &1309465589
 GameObject:
   m_ObjectHideFlags: 0
@@ -5668,6 +5810,11 @@ CanvasRenderer:
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8085929019947430214, guid: d1231165f24f1624f943d87887030116, type: 3}
   m_PrefabInstance: {fileID: 1188829732}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1394966531 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1835525017828269298, guid: d1231165f24f1624f943d87887030116, type: 3}
+  m_PrefabInstance: {fileID: 2031862679}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1445498918
 GameObject:
@@ -6023,6 +6170,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7571051264685268726, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
   m_PrefabInstance: {fileID: 1494059509}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1494059515 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 1494059509}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1 &1509614740
 GameObject:
   m_ObjectHideFlags: 0
@@ -6149,6 +6307,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1509614740}
   m_CullTransparentMesh: 1
+--- !u!114 &1549641711 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 1151065169}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
+--- !u!114 &1580475757 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 1042987804}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1 &1606234149
 GameObject:
   m_ObjectHideFlags: 0
@@ -6578,6 +6758,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7571051264685268726, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
   m_PrefabInstance: {fileID: 1662295250}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1662295256 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 1662295250}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1001 &1674789204
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6697,6 +6888,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7571051264685268726, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
   m_PrefabInstance: {fileID: 1674789204}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1674789210 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 1674789204}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1001 &1676291031
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6816,6 +7018,28 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7571051264685268726, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
   m_PrefabInstance: {fileID: 1676291031}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1679901291 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 518233359}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
+--- !u!114 &1683132532 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 1676291031}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1001 &1700559616
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7423,6 +7647,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7571051264685268726, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
   m_PrefabInstance: {fileID: 1803324687}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1803324693 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 1803324687}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1001 &1812814858
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7787,6 +8022,22 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7571051264685268726, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
   m_PrefabInstance: {fileID: 1859057441}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1859057447 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 1859057441}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
+--- !u!1 &1896277274 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1835525017828269298, guid: d1231165f24f1624f943d87887030116, type: 3}
+  m_PrefabInstance: {fileID: 641636271}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1906667746
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7906,6 +8157,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7571051264685268726, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
   m_PrefabInstance: {fileID: 1906667746}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1906667752 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 1906667746}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!114 &1925203436 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8361876209125160904, guid: d1231165f24f1624f943d87887030116, type: 3}
@@ -7917,6 +8179,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &1930559769 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 502068474}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1 &1937603415
 GameObject:
   m_ObjectHideFlags: 0
@@ -8370,6 +8643,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1993382651}
   m_CullTransparentMesh: 1
+--- !u!114 &1994617039 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 1812814858}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1 &1998752705 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8085929019947430214, guid: d1231165f24f1624f943d87887030116, type: 3}
@@ -8684,6 +8968,28 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7571051264685268726, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
   m_PrefabInstance: {fileID: 2046275305}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2046275311 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 2046275305}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
+--- !u!114 &2064780092 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 325574320}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1 &2075711844
 GameObject:
   m_ObjectHideFlags: 0
@@ -9186,6 +9492,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2101376663}
   m_CullTransparentMesh: 1
+--- !u!114 &2104277847 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 2080268156}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1 &2115579522
 GameObject:
   m_ObjectHideFlags: 0
@@ -9586,6 +9903,28 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7571051264685268726, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
   m_PrefabInstance: {fileID: 2130707121}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2130707127 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 2130707121}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
+--- !u!114 &2133037197 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 1718519183}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
 --- !u!1001 &2135382727
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9704,6 +10043,22 @@ RectTransform:
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7571051264685268726, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
   m_PrefabInstance: {fileID: 2135382727}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2135382733 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 498252394108466451, guid: 3e3f7274e92ef0044a296158374cc9ef, type: 3}
+  m_PrefabInstance: {fileID: 2135382727}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b37e433a12f1fe45998da2a1b830789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlotUI
+--- !u!1 &2147071293 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4995220416111183541, guid: 707bdbb7f6b06104fbdcbc86445812c6, type: 3}
+  m_PrefabInstance: {fileID: 2998308939981363790}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2998308939981363790
 PrefabInstance:
@@ -10972,6 +11327,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2464386104224372410, guid: 707bdbb7f6b06104fbdcbc86445812c6, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2998308939981363795}
+    - targetCorrespondingSourceObject: {fileID: 4995220416111183541, guid: 707bdbb7f6b06104fbdcbc86445812c6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2998308939981363799}
   m_SourcePrefab: {fileID: 100100000, guid: 707bdbb7f6b06104fbdcbc86445812c6, type: 3}
 --- !u!224 &2998308939981363791 stripped
 RectTransform:
@@ -11047,14 +11405,58 @@ MonoBehaviour:
   - {fileID: 8612959}
   - {fileID: 765151663}
   lockOverlays:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 1156325074}
+  - {fileID: 1394966531}
+  - {fileID: 1896277274}
+  - {fileID: 963572517}
   - {fileID: 170249246}
   - {fileID: 2003265833}
   - {fileID: 442755135}
   - {fileID: 424703299}
+--- !u!114 &2998308939981363799
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2147071293}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e769b49d5f57f27a9557136b9f3fc0a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryUI
+  inventoryManager: {fileID: 2121261764}
+  slotUIs:
+  - {fileID: 1037888134}
+  - {fileID: 807292717}
+  - {fileID: 2064780092}
+  - {fileID: 1994617039}
+  - {fileID: 1803324693}
+  - {fileID: 2133037197}
+  - {fileID: 2130707127}
+  - {fileID: 1228460573}
+  - {fileID: 804480702}
+  - {fileID: 1859057447}
+  - {fileID: 1674789210}
+  - {fileID: 335855922}
+  - {fileID: 1170596896}
+  - {fileID: 984584653}
+  - {fileID: 433791624}
+  - {fileID: 1662295256}
+  - {fileID: 2046275311}
+  - {fileID: 2104277847}
+  - {fileID: 1580475757}
+  - {fileID: 1549641711}
+  - {fileID: 1679901291}
+  - {fileID: 2135382733}
+  - {fileID: 1930559769}
+  - {fileID: 1906667752}
+  - {fileID: 1304878673}
+  - {fileID: 820663418}
+  - {fileID: 85800713}
+  - {fileID: 1292355523}
+  - {fileID: 1683132532}
+  - {fileID: 1494059515}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

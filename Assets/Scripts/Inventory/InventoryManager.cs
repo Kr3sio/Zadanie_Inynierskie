@@ -23,7 +23,7 @@ public class InventoryManager : MonoBehaviour
 {
     [Header("Inventory Capacity")]
     public int currentCapacity = 8;
-    public const int MaxCapasity = 32;
+    public const int MaxCapasity = 30;
 
     public List<InventorySlot> slots = new List<InventorySlot>();
 
