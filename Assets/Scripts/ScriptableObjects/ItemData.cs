@@ -8,7 +8,7 @@ public enum ItemType
     Loot        // Złom, składniki, znajdźki
 }
 
-[CreateAssetMenu(fileName = "NowyPrzedmiot", menuName = "Ekwipunek/Przedmiot")]
+[CreateAssetMenu(fileName = "NewItem", menuName = "System/Item")]
 public class ItemData : ScriptableObject
 {
     public string itemName;
@@ -18,7 +18,10 @@ public class ItemData : ScriptableObject
     public int maxStack = 99;
 
     [TextArea(3, 6)]
-    public string description; 
+    public string description;
+
+    [Header("Effect")]
+    public ItemEffect effect;
 
     
     public bool CanEquipToHotbar => itemType == ItemType.Consumable;

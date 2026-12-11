@@ -1,51 +1,45 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+[RequireComponent(typeof(HotbarManager))]
 public class HotbarInput : MonoBehaviour
 {
     private HotbarManager hotbarManager;
-    void Start()
+    void Awake()
     {
         hotbarManager = GetComponent<HotbarManager>();
     }
 
-    public void OnHotbar1(InputAction.CallbackContext context)
+    private void TryUse(int index)
     {
-        if (context.performed) hotbarManager.UseSlot(0);
+        if (hotbarManager == null) hotbarManager = GetComponent<HotbarManager>();
+        if (hotbarManager == null) return;
+        if (Time.timeScale == 0f) return;
+        if (index < 0 || index >= hotbarManager.currentCapacity) return;
+
+        hotbarManager.UseSlot(index);
     }
 
-    public void OnHotbar2(InputAction.CallbackContext context)
-    {
-        if (context.performed) hotbarManager.UseSlot(1);
-    }
+    public void OnHotbar1(InputValue value) { if (value.isPressed) TryUse(0); }
+   
 
-    public void OnHotbar3(InputAction.CallbackContext context)
-    {
-        if (context.performed) hotbarManager.UseSlot(2);
-    }
+    public void OnHotbar2(InputValue value) { if (value.isPressed) TryUse(1); }
 
-    public void OnHotbar4(InputAction.CallbackContext context)
-    {
-        if (context.performed) hotbarManager.UseSlot(3);
-    }
 
-    public void OnHotbar5(InputAction.CallbackContext context)
-    {
-        if (context.performed && hotbarManager.currentCapacity >= 5) hotbarManager.UseSlot(4);
-    }
+    public void OnHotbar3(InputValue value) { if (value.isPressed) TryUse(2); }
 
-    public void OnHotbar6(InputAction.CallbackContext context)
-    {
-        if (context.performed && hotbarManager.currentCapacity >= 6) hotbarManager.UseSlot(5);
-    }
 
-    public void OnHotbar7(InputAction.CallbackContext context)
-    {
-        if (context.performed && hotbarManager.currentCapacity >= 7) hotbarManager.UseSlot(6);
-    }
+    public void OnHotbar4(InputValue value) { if (value.isPressed) TryUse(3); }
 
-    public void OnHotbar8(InputAction.CallbackContext context)
-    {
-        if (context.performed && hotbarManager.currentCapacity >= 8) hotbarManager.UseSlot(7);
-    }
+    public void OnHotbar5(InputValue value) { if (value.isPressed) TryUse(4); }
+
+
+    public void OnHotbar6(InputValue value) { if (value.isPressed) TryUse(5); }
+
+
+    public void OnHotbar7(InputValue value) { if (value.isPressed) TryUse(6); }
+
+
+    public void OnHotbar8(InputValue value) { if (value.isPressed) TryUse(7); }
+
 }

@@ -4,7 +4,7 @@ using UnityEngine.UI;
 using TMPro;
 using Unity.VisualScripting;
 
-public class InventorySlotUI : MonoBehaviour, IBeginDragHandler, IEndDragHandler, IDragHandler
+public class InventorySlotUI : MonoBehaviour, IBeginDragHandler, IEndDragHandler, IDragHandler, IDropHandler
 {
     [Header("slot UI elements")]
     public Image iconImage;
@@ -17,11 +17,16 @@ public class InventorySlotUI : MonoBehaviour, IBeginDragHandler, IEndDragHandler
     private Canvas mainCanvas;
     private CanvasGroup canvasGroup;
 
+    private static InventorySlotUI draggedSlotUI;
+
     private void Awake()
     {
         mainCanvas = GetComponentInParent<Canvas>();
-        canvasGroup = iconImage.GetComponent<CanvasGroup>();
-        if (canvasGroup == null) canvasGroup = iconImage.gameObject.AddComponent<CanvasGroup>();
+        if (iconImage != null)
+        {
+            canvasGroup = iconImage.GetComponent<CanvasGroup>();
+            if (canvasGroup == null) canvasGroup = iconImage.gameObject.AddComponent<CanvasGroup>();
+        }
     }
 
     public void UpdateSlotUI(InventorySlot slot, bool isUnlocked)
@@ -37,6 +42,7 @@ public class InventorySlotUI : MonoBehaviour, IBeginDragHandler, IEndDragHandler
         }
         else
         {
+            iconImage.sprite = null;
             iconImage.enabled = false;
             amountText.text = "";
         }
@@ -46,15 +52,17 @@ public class InventorySlotUI : MonoBehaviour, IBeginDragHandler, IEndDragHandler
 
     public void OnBeginDrag(PointerEventData eventData)
     {
-        if (assignedSlot == null || assignedSlot.IsEmpty || !assignedSlot.item.CanEquipToHotbar) return;
+        if (assignedSlot == null || assignedSlot.IsEmpty) return;
+
+        draggedSlotUI = this;
         originalParent = iconImage.transform.parent;
         iconImage.transform.SetParent(mainCanvas.transform);
-        canvasGroup.blocksRaycasts = false;
+        if (canvasGroup != null) canvasGroup.blocksRaycasts = false;
     }
 
     public void OnDrag(PointerEventData eventData)
     {
-        if (!canvasGroup)
+        if (canvasGroup != null && iconImage != null)
         {
             iconImage.transform.position = eventData.position;
         }
@@ -62,10 +70,110 @@ public class InventorySlotUI : MonoBehaviour, IBeginDragHandler, IEndDragHandler
 
     public void OnEndDrag(PointerEventData eventData)
     {
+        if (iconImage == null) return;
+
         iconImage.transform.SetParent(originalParent);
         iconImage.transform.localPosition = Vector3.zero;
-        canvasGroup.blocksRaycasts = true;
+        if (canvasGroup != null) canvasGroup.blocksRaycasts = true;
+        draggedSlotUI = null;
     }
 
-   
+    public void OnDrop(PointerEventData eventData)
+    {
+        // ZABEZPIECZENIE: Jeśli slot docelowy ma włączoną nakładkę blokady, przerywamy działanie
+        if (lockedOverlay != null && lockedOverlay.activeSelf) return;
+
+        InventorySlot targetSlot = this.assignedSlot;
+        if (targetSlot == null) return;
+
+        // 1. Przeciąganie z innego slotu ekwipunku
+        InventorySlotUI draggedInventorySlotUI = eventData.pointerDrag?.GetComponent<InventorySlotUI>();
+        if (draggedInventorySlotUI != null && draggedInventorySlotUI != this)
+        {
+            InventorySlot sourceSlot = draggedInventorySlotUI.assignedSlot;
+            if (sourceSlot == null || sourceSlot.IsEmpty) return;
+
+            ProcessDropLogic(sourceSlot, targetSlot);
+            RefreshAllUI();
+            return;
+        }
+
+        // 2. Przeciąganie z hotbara do ekwipunku
+        HotbarSlotUI draggedHotbarSlotUI = eventData.pointerDrag?.GetComponent<HotbarSlotUI>();
+        if (draggedHotbarSlotUI != null)
+        {
+            HotbarManager hotbarManager = FindObjectOfType<HotbarManager>();
+            if (hotbarManager == null) return;
+
+            InventorySlot sourceSlot = hotbarManager.hotbarSlots[draggedHotbarSlotUI.slotIndex];
+            if (sourceSlot == null || sourceSlot.IsEmpty) return;
+
+            if (!targetSlot.IsEmpty && targetSlot.item != null && !targetSlot.item.CanEquipToHotbar)
+                return;
+
+            ProcessDropLogic(sourceSlot, targetSlot);
+
+            // Hotbar trzyma maks. 1 sztukę — jeśli po zamianie wpadł stos, nadmiar wraca do ekwipunku
+            if (!sourceSlot.IsEmpty && sourceSlot.item != null && sourceSlot.amount > 1)
+            {
+                int extraAmount = sourceSlot.amount - 1;
+                sourceSlot.amount = 1;
+
+                InventoryManager inventoryManager = FindObjectOfType<InventoryManager>();
+                if (inventoryManager != null)
+                {
+                    inventoryManager.AddItem(sourceSlot.item, extraAmount);
+                }
+            }
+
+            RefreshAllUI();
+        }
+    }
+
+    // Pomocnicza metoda do logiki wymiany / stakowania, żeby nie duplikować kodu
+    private void ProcessDropLogic(InventorySlot sourceSlot, InventorySlot targetSlot)
+    {
+
+        if (sourceSlot == null || targetSlot == null || sourceSlot == targetSlot || sourceSlot.IsEmpty)
+            return;
+
+        if (targetSlot.IsEmpty)
+        {
+            targetSlot.item = sourceSlot.item;
+            targetSlot.amount = sourceSlot.amount;
+            sourceSlot.Clear();
+            return;
+        }
+        
+        if (targetSlot.item == sourceSlot.item && targetSlot.item.isStackable)
+        {
+            int spaceLeft = targetSlot.item.maxStack - targetSlot.amount;
+            int toAdd = Mathf.Min(spaceLeft, sourceSlot.amount);
+
+            targetSlot.amount += toAdd;
+            sourceSlot.amount -= toAdd;
+
+            if (sourceSlot.amount <= 0) sourceSlot.Clear();
+
+            return;
+        }
+        
+            ItemData tempItem = targetSlot.item;
+            int tempAmount = targetSlot.amount;
+
+            targetSlot.item = sourceSlot.item;
+            targetSlot.amount = sourceSlot.amount;
+
+            sourceSlot.item = tempItem;
+            sourceSlot.amount = tempAmount;
+        
+    }
+
+    private void RefreshAllUI()
+    {
+        FindObjectOfType<InventoryUI>()?.UpdateInventoryUI();
+        FindObjectOfType<HotbarUI>()?.UpdateUI();
+    }
+
+
 }

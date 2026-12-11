@@ -12,6 +12,8 @@ public class PauseMenu : MonoBehaviour
     [Header("Główny kontener")]
     [SerializeField] private GameObject pauseMenuContainer;
 
+    [SerializeField] private GameObject gameHud;
+
     [Header("Zakładki")]
     [SerializeField] private GameObject[] tabPanels;
     [SerializeField] private Button[] tabButtons;
@@ -94,6 +96,7 @@ public class PauseMenu : MonoBehaviour
     {
         isPaused = true;
         pauseMenuContainer.SetActive(true);
+        gameHud.SetActive(false);
         Time.timeScale = 0f;
 
         Cursor.visible = true;
@@ -107,6 +110,7 @@ public class PauseMenu : MonoBehaviour
     {
         isPaused = false;
         pauseMenuContainer.SetActive(false);
+        gameHud.SetActive(true);
         Time.timeScale = 1f;
 
         Cursor.visible = false;

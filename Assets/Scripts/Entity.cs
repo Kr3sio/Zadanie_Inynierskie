@@ -72,7 +72,12 @@ public class Entity : MonoBehaviour
         if (currentHP <= 0) Die();
     }
 
-    
+    public void TakeHealth(float incomingHealing)
+    {
+        currentHP = Mathf.Min(maxHP, currentHP + incomingHealing);
+    }
+
+
 
     protected virtual void HandleMovement() { }
 

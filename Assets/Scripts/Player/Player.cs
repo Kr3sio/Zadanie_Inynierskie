@@ -30,10 +30,10 @@ public class Player : Entity
 
     
 
-    protected int facingDir = 1;
+    public int facingDir = 1;
     protected bool facingRight = true;
 
-    private Vector2 lastNonZeroMovement = Vector2.down;
+    public Vector2 lastNonZeroMovement = Vector2.down;
 
 
     public int gold = 15;
